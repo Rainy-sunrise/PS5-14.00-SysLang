@@ -5,3 +5,4 @@
 a8932d120df9be3b7c37b19946f2191a9b22aa91f9e7085a9c5fc567540ffa84  evidence/14.00-kstuff_dbg-syslang.log
 cccf1cff35e25e82d3b25c8d612d0f2668efe0be111eaebe6561d5aa94da3b3e  evidence/14.00-syslang-zh-Hans-send.log
 663c4672a2e54b3adeaba917fe32660a9b2b109db8014b2f92ad777643cc7f38  evidence/14.00-aniketoshen-autostart-setup.log
+5392d89fcbcdfbd7fc790e8e8383f0ee2bf594244bd1c3603a7f03c591b2b8e7  assets/14.00-zh-hans-home.jpg

@@ -20,11 +20,17 @@
 >
 > 证据日志：[evidence/14.00-kstuff_dbg-syslang.log](evidence/14.00-kstuff_dbg-syslang.log)
 
+<p align="center">
+  <img src="assets/14.00-zh-hans-home.jpg" alt="PS5 14.00 实测截图：主界面已为简体中文，右上角显示系统固件 14.00" width="85%">
+</p>
+<p align="center"><sub>实机截图（2026-12-20 15:52，PS5 固件 14.00）：切换后主界面为简体中文「游戏 / 媒体 / 查看产品」，右侧为 AniketosHEN 实时状态栏（PS5 固件: 14.00）。</sub></p>
+
 ## 仓库内容
 
 | 路径 | 说明 |
 |---|---|
 | `build/syslang-zh-Hans.elf` | **14.00 实测通过的可直接发送 ELF**（与桌面存放版逐字节一致） |
+| `assets/14.00-zh-hans-home.jpg` | 14.00 实机截图（简体中文主界面 + 固件 14.00 状态栏） |
 | `source/` | 对应的完整修改版 `ps5-syslang` 源码树（v0.4 + 调试检查点 / 文件日志） |
 | `sdk-stub/` | `ps5-payload-sdk` 缺少的 `libSceShellUIUtil.so` 链接桩源码与构建脚本 |
 | `scripts/build-syslang-14.00.sh` | 复现 `build/syslang-zh-Hans.elf` 的构建脚本 |
