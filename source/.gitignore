@@ -1,0 +1,9 @@
+*.elf
+*.bak
+shellui_hook_elf.c
+build/
+hook-build/
+diagnostics/
+.*/
+/tests/
+AGENT.md

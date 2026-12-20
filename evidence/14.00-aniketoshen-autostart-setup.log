@@ -1,0 +1,13 @@
+[autostart-setup] start elf_len=252288
+[autostart-setup] write elf r=0 errno=0
+[autostart-setup] write marker r=0 errno=0 path=/data/AniketosHEN/payloads/syslang-zh-Hans.elf.auto_start
+[autostart-setup] write cfg r=0 errno=0 path=/data/AniketosHEN/payloads/syslang-zh-Hans.elf.json
+[autostart-setup] verify elf size=252288 (expect 252288)
+[autostart-setup] verify marker size=0
+[autostart-setup] verify cfg size=57 content={
+[autostart-setup] entry: .
+[autostart-setup] entry: ..
+[autostart-setup] entry: syslang-zh-Hans.elf
+[autostart-setup] entry: syslang-zh-Hans.elf.auto_start
+[autostart-setup] entry: syslang-zh-Hans.elf.json
+[autostart-setup] done

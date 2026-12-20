@@ -1,0 +1,204 @@
+[syslang-loader] main entry target=11
+[syslang-loader] current_lang=0
+[syslang-loader] shellui pid=59
+[syslang-loader] resolve_language_args=0
+[syslang-loader] main entry target=11
+[syslang-loader] current_lang=0
+[syslang-loader] shellui pid=59
+[syslang-loader] resolve_language_args=0
+[syslang-loader] user_init=0
+[syslang-loader] shelluiutil_init=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246020000
+[syslang-inject] entry=0x2460300d0 args=0x246038000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x24603c000 state=0x246040000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f503ec
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=4
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=0 hook_result=0 waiting=0 ready=0
+[ps5-syslang-loader] pid=59 target=11 hook_result=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f529cc
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=2
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246020000
+[syslang-inject] entry=0x2460300d0 args=0x246038000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x24603c000 state=0x246040000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f524ac
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=4
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f529cc
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=3
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f5294c
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=3
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x80bf2983f
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=13
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f503ec
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=7
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x818731eed
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=7
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x8235a5661
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=16
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f503ec
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=25
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x815f529ac
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=4
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=6836 ready=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] deferring interrupted site: pid=59 rip=0x811fbf3d8
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=2
+[syslang-loader] attempt=0 pt_attach_event_wait=0 errno=0
+[syslang-inject] original rip=0x815f5248c rsp=0x7ef6fb3f8 scratch=0x246024000
+[syslang-inject] entry=0x2460340d0 args=0x24603c000
+[syslang-inject] code_prot=0x5 state_prot=0x3
+[syslang-inject] bootstrap=0x246068000 state=0x24606c000 restore=0x815f5248c
+[syslang-loader] exec_preserved=0
+[syslang-loader] status poll i=0 ce=0 status=-1
+[syslang-loader] hook status=0
+[syslang-ptrace] event wait resolved: syscall=0x815f5248c caller=0x815f7b874 offsets=0x248c/0x34
+[syslang-ptrace] event wait accepted: pid=59 rip=0x815f5248c attempts=1
+[syslang-inject] cleanup_result=0 image=0 args=0 stack=0 bootstrap=0
+[syslang-loader] cleanup_error=0 read_error=0
+[ps5-syslang-loader] operation=1 hook_result=0 waiting=0 ready=1
+[ps5-syslang-loader] Home URI result=0
